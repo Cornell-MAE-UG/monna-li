@@ -3,7 +3,7 @@ layout: project
 title: Torque Wrench Analysis
 description: Class Assignment
 technologies: [Autodesk Fusion, ANSYS]
-image: /assets/images/thermo-0.png
+image: /assets/images/torque-wrench.png
 ---
 
 <embed src="{{ '/assets/pdfs/mae3270-final-homework.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px">
